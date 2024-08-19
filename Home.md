@@ -4,7 +4,7 @@ In this documentation you'll find everything you need to go on with the Dynapaw 
 ## Summaries
 In here you'll find out all the contents of this Wiki, and you'll be able to directly access them, by clicking them.
 
-1. [Healing Neko](https://git.cloud.catpawz.eu/Dynapaw/public_wiki/wiki/APP+-+Healing+Neko.-) - Flutter based app
+1. [Healing Neko](https://github.com/fluffy-catpawz/Wiki/wiki/Healing-Neko) - Flutter based app
 
 
 ## Request a change
